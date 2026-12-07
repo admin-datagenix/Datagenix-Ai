@@ -1,6 +1,9 @@
-"use client";
+import LegalDocument from "@/Components/corporate/LegalDocument";
 
-import { useState, useRef, useEffect } from "react";
+export const metadata = {
+  title: "Terms & Conditions",
+  description: "Terms and conditions governing the use of DatagenixAI LLP's website and services.",
+};
 
 const SECTIONS = [
   {
@@ -68,196 +71,25 @@ const SECTIONS = [
   },
 ];
 
-function useInView(threshold = 0.08) {
-  const ref = useRef(null);
-  const [inView, setInView] = useState(false);
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const obs = new IntersectionObserver(
-      ([e]) => { if (e.isIntersecting) setInView(true); },
-      { threshold }
-    );
-    obs.observe(el);
-    return () => obs.disconnect();
-  }, [threshold]);
-  return [ref, inView];
-}
-
-function Eyebrow({ label }) {
-  return (
-    <div style={{
-      display: "inline-flex", alignItems: "center", gap: "8px",
-      fontSize: "0.62rem", fontWeight: 500, letterSpacing: "0.18em",
-      textTransform: "uppercase", color: "#28e7c5",
-    }}>
-      <span style={{
-        width: "5px", height: "5px", borderRadius: "50%",
-        background: "#28e7c5", boxShadow: "0 0 8px #28e7c5", flexShrink: 0,
-      }} />
-      {label}
-    </div>
-  );
-}
-
-function SectionCard({ section }) {
-  const [ref, inView] = useInView(0.1);
-  const [hov, setHov] = useState(false);
-
-  return (
-    <div
-      ref={ref}
-      onMouseEnter={() => setHov(true)}
-      onMouseLeave={() => setHov(false)}
-      style={{
-        position: "relative",
-        padding: "28px 32px",
-        borderRadius: "16px",
-        background: hov ? "rgba(33,198,207,0.04)" : "rgba(255,255,255,0.02)",
-        border: `1px solid ${hov ? "rgba(33,198,207,0.2)" : "rgba(33,198,207,0.08)"}`,
-        transition: "all 0.3s ease",
-        opacity: inView ? 1 : 0,
-        transform: inView ? "translateY(0)" : "translateY(24px)",
-        cursor: "default",
-      }}
-    >
-      {/* watermark number */}
-      <div style={{
-        position: "absolute", top: "16px", right: "24px",
-        fontSize: "4rem", fontWeight: 800, lineHeight: 1,
-        color: "rgba(33,198,207,0.04)", userSelect: "none", pointerEvents: "none",
-        letterSpacing: "-0.05em",
-      }}>
-        0{section.id}
-      </div>
-
-      {/* header row */}
-      <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "10px", marginBottom: "14px" }}>
-        <span style={{
-          fontSize: "0.6rem", letterSpacing: "0.12em", textTransform: "uppercase",
-          padding: "4px 10px", borderRadius: "999px",
-          border: "1px solid rgba(33,198,207,0.2)",
-          color: "rgba(33,198,207,1)", background: "rgba(33,198,207,0.05)",
-        }}>
-          {section.tag}
-        </span>
-      </div>
-
-      <h2 style={{
-        fontSize: "clamp(1.1rem, 2.5vw, 1.35rem)", fontWeight: 800,
-        color: "white", letterSpacing: "-0.02em", margin: "0 0 12px",
-        lineHeight: 1.2,
-      }}>
-        {section.id}. {section.title}
-      </h2>
-
-      <div style={{ height: "1px", background: "linear-gradient(90deg, rgba(33,198,207,0.2), transparent)", marginBottom: "14px" }} />
-
-      <p style={{
-        fontSize: "0.88rem", lineHeight: 1.8,
-        color: "rgba(255,255,255,0.75)", margin: 0,
-      }}>
-        {section.content}
-      </p>
-    </div>
-  );
-}
-
 export default function TermsPage() {
   return (
-    <>
-      <style>{`
-        html { scroll-behavior: smooth; }
-        *, *::before, *::after { box-sizing: border-box; }
-        @keyframes heroFadeUp {
-          from { opacity: 0; transform: translateY(20px); }
-          to   { opacity: 1; transform: translateY(0); }
-        }
-        @keyframes pulse {
-          0%,100% { opacity:1; transform:scale(1); }
-          50%      { opacity:0.6; transform:scale(0.85); }
-        }
-      `}</style>
-
-      <main
-        className="bg-linear-to-r from-[#140c30] via-[#153D4C] to-[#16A085]"
-        style={{ minHeight: "100vh", position: "relative", overflowX: "hidden" }}
-      >
-        {/* Ambient glow top */}
-        <div style={{
-          position: "fixed", top: "-200px", left: "50%", transform: "translateX(-50%)",
-          width: "800px", height: "600px", borderRadius: "50%",
-          background: "radial-gradient(circle, rgba(33,198,207,0.06) 0%, transparent 65%)",
-          pointerEvents: "none", zIndex: 0,
-        }} />
-
-        {/* ── Header ── */}
-        <header style={{
-          position: "relative", zIndex: 1,
-          maxWidth: "900px", margin: "0 auto",
-          padding: "clamp(80px,12vw,120px) clamp(20px,4vw,60px) clamp(24px,3vw,48px)",
-          display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center",
-        }}>
-          <div style={{
-            marginBottom: "20px",
-            animation: "heroFadeUp 0.7s ease forwards",
-            display: "inline-block", padding: "6px 14px", borderRadius: "999px",
-            background: "rgba(33,198,207,0.08)", border: "1px solid rgba(33,198,207,0.25)",
-            boxShadow: "0 0 20px rgba(33,198,207,0.15)",
-          }}>
-            <Eyebrow label="Legal" />
-          </div>
-
-          <h1
-            className="text-[2.4rem] sm:text-[3.2rem] lg:text-[4rem] font-bold text-white leading-[1.08] tracking-[-0.03em] mb-4"
-            style={{ animation: "heroFadeUp 0.8s ease 0.1s both" }}
-          >
-            Terms &amp; <span className="text-[#28E7C5]">Conditions</span>
-          </h1>
-
-          <p style={{
-            fontSize: "0.88rem", lineHeight: 1.75,
-            color: "rgba(255,255,255,0.6)", margin: "0 0 28px",
-            animation: "heroFadeUp 0.8s ease 0.2s both",
-          }}>
-            Effective Date:{" "}
-            <span style={{ color: "#28e7c5", fontWeight: 600 }}>21 January 2026</span>
-          </p>
-
-          {/* Divider */}
-          <div style={{
-            width: "100%", height: "1px",
-            background: "linear-gradient(90deg, transparent, rgba(33,198,207,0.2), transparent)",
-            animation: "heroFadeUp 0.8s ease 0.3s both",
-          }} />
-        </header>
-
-        {/* ── Content ── */}
-        <div style={{ position: "relative", zIndex: 1, maxWidth: "900px", margin: "0 auto", padding: "0 clamp(20px,4vw,60px) clamp(60px,8vw,100px)" }}>
-          <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-            {SECTIONS.map((s) => (
-              <SectionCard key={s.id} section={s} />
-            ))}
-          </div>
-
-          {/* Footer note */}
-          <div style={{
-            marginTop: "48px", padding: "24px 28px", borderRadius: "12px",
-            background: "rgba(33,198,207,0.04)", border: "1px solid rgba(33,198,207,0.12)",
-            display: "flex", gap: "14px", alignItems: "flex-start",
-          }}>
-            <div style={{
-              flexShrink: 0, width: "8px", height: "8px", borderRadius: "50%",
-              background: "#28e7c5", boxShadow: "0 0 8px #28e7c5", marginTop: "6px",
-              animation: "pulse 2s ease-in-out infinite",
-            }} />
-            <p style={{ margin: 0, fontSize: "0.82rem", lineHeight: 1.75, color: "rgba(255,255,255,0.5)" }}>
-              These Terms were last updated on <span style={{ color: "#28e7c5" }}>21 January 2026</span>. DatagenixAI LLP reserves the right to modify these Terms at any time. Continued use of our services after changes constitutes your acceptance of the revised Terms. For queries, contact us at{" "}
-              <a href="mailto:info@datagenixai.in" style={{ color: "#28e7c5", textDecoration: "none" }}>info@datagenix.in</a>.
-            </p>
-          </div>
-        </div>
-      </main>
-    </>
+    <LegalDocument
+      breadcrumb="Terms & Conditions"
+      title="Terms & Conditions"
+      description="The terms that govern your use of the DatagenixAI LLP website and services."
+      effectiveDate="21 January 2026"
+      parts={[{ id: "terms", title: "Terms & Conditions", sections: SECTIONS }]}
+      note={
+        <>
+          These Terms were last updated on <strong className="font-semibold text-[#1e1b4b]">21 January 2026</strong>.
+          DatagenixAI LLP reserves the right to modify these Terms at any time. Continued use of our services after
+          changes constitutes your acceptance of the revised Terms. For queries, contact us at{" "}
+          <a href="mailto:info@datagenix.in" className="font-semibold text-[#9333EA] hover:underline">
+            info@datagenix.in
+          </a>
+          .
+        </>
+      }
+    />
   );
 }
