@@ -21,7 +21,7 @@ export default function CorporateServices() {
           </Button>
         </Reveal>
 
-        <div className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-[#DCE6F5] bg-[#DCE6F5] sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid gap-px overflow-hidden rounded-2xl border border-[#DCE6F5] bg-[#DCE6F5] sm:mt-16 sm:grid-cols-2 xl:grid-cols-4">
           {SERVICES.map((service, i) => (
             <Reveal key={service.id} delay={(i % 4) * 70} className="bg-white">
               <article className="group relative flex h-full flex-col p-7 transition-colors duration-300 hover:bg-[#FBFCFF]">

@@ -167,7 +167,7 @@ export default function CorporateContact() {
                 </div>
 
                 <label className="mb-2 mt-5 block text-sm font-semibold">Preferred Contact *</label>
-                <div className="grid grid-cols-3 gap-2">
+                <div className="grid grid-cols-1 gap-2 min-[420px]:grid-cols-3">
                   {CONTACT_PREFS.map((opt) => (
                     <button
                       key={opt}

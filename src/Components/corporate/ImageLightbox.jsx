@@ -37,7 +37,7 @@ export default function ImageLightbox({ src, alt, fit = "cover", onClose }) {
       onClick={onClose}
     >
       <div className="absolute inset-x-0 top-0 z-[10001] flex items-center justify-between gap-3 px-4 pb-2 pt-4 sm:px-6 sm:pt-5">
-        <p className="text-sm text-[#c4b5fd]">Press Esc or tap outside to close</p>
+        <p className="hidden text-sm text-[#c4b5fd] sm:block">Press Esc or tap outside to close</p>
         <button
           type="button"
           onClick={(e) => {
@@ -53,21 +53,24 @@ export default function ImageLightbox({ src, alt, fit = "cover", onClose }) {
 
       <div className="relative w-full max-w-5xl" onClick={(e) => e.stopPropagation()}>
         <div
-          className={`relative mx-auto max-h-[min(85vh,720px)] min-h-[200px] w-full overflow-hidden rounded-xl ring-1 ring-white/10 ${
+          className={`relative mx-auto aspect-[4/3] max-h-[min(78vh,720px)] w-full min-h-[min(50vw,200px)] overflow-hidden rounded-xl ring-1 ring-white/10 sm:aspect-[16/10] sm:max-h-[min(85vh,720px)] ${
             fit === "contain" ? "bg-[#f5f3ff]" : "bg-[#1e1b4b]"
           }`}
-          style={{ aspectRatio: "16/10" }}
         >
           <Image
             src={src}
             alt={alt}
             fill
-            className={fit === "contain" ? "object-contain p-4" : "object-contain"}
+            className={fit === "contain" ? "object-contain p-2 sm:p-4" : "object-contain"}
             sizes="100vw"
             priority
           />
         </div>
-        {alt ? <p className="mt-4 text-center text-sm text-[#e9e0f5]">{alt}</p> : null}
+        {alt ? (
+          <p className="mt-3 px-2 text-center text-xs leading-snug text-[#e9e0f5] sm:mt-4 sm:text-sm">
+            {alt}
+          </p>
+        ) : null}
         <button
           type="button"
           onClick={onClose}

@@ -44,7 +44,7 @@ export default function CorporateTestimonials() {
             />
           </Reveal>
 
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
             {visible.map((t) => (
               <article key={t.name} className="card-dark flex h-full flex-col p-5">
                 <span className="text-[10px] font-bold uppercase tracking-wide text-[#22d3ee]">{t.sector}</span>

@@ -1,13 +1,14 @@
 import { WaveEyebrow } from "./SectionWave";
 
+/** Small section label — logo purple on light sections, logo cyan on dark (e.g. Client Testimonials). */
 export function Eyebrow({ children, dark = false, className = "" }) {
   return (
     <span
-      className={`inline-flex items-center gap-2.5 text-sm font-semibold uppercase tracking-[0.14em] ${
-        dark ? "text-[#22d3ee]" : "text-[#9333ea]"
+      className={`inline-flex max-w-full flex-wrap items-center justify-center gap-2 text-xs font-bold uppercase tracking-[0.12em] sm:gap-2.5 sm:text-sm sm:tracking-[0.16em] ${
+        dark ? "text-[var(--corp-cyan)]" : "text-[var(--corp-purple-600)]"
       } ${className}`}
     >
-      <WaveEyebrow dark={dark} />
+      <WaveEyebrow />
       {children}
     </span>
   );
@@ -37,8 +38,8 @@ export default function SectionHeading({
           dark ? "!text-white" : ""
         } ${
           singleLineTitle
-            ? "text-2xl sm:text-3xl lg:text-[2.15rem] xl:text-[2.4rem] xl:whitespace-nowrap"
-            : "text-3xl sm:text-4xl lg:text-[2.75rem] text-balance"
+            ? "max-w-4xl text-balance text-xl sm:text-2xl md:text-3xl lg:text-[2.15rem] xl:text-[2.4rem]"
+            : "text-balance text-2xl sm:text-3xl lg:text-4xl xl:text-[2.75rem]"
         }`}
       >
         {title}

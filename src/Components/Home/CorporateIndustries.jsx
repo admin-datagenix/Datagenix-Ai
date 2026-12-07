@@ -20,7 +20,7 @@ export default function CorporateIndustries() {
           />
         </Reveal>
 
-        <div className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid gap-4 sm:mt-16 sm:grid-cols-2 xl:grid-cols-4">
           {INDUSTRIES.map((industry, i) => (
             <Reveal
               key={industry.name}

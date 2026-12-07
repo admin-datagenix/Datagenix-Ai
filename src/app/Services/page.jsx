@@ -115,7 +115,7 @@ export default function ServicesPage() {
               description="A proven engineering process that keeps every engagement focused on business outcomes."
             />
           </Reveal>
-          <ol className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <ol className="mt-10 grid gap-6 sm:mt-16 sm:grid-cols-2 xl:grid-cols-4">
             {PROCESS.map((step, i) => (
               <Reveal as="li" key={step.title} delay={i * 90}>
                 <div className="relative h-full rounded-2xl border border-[#DCE6F5] bg-white p-7">

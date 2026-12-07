@@ -10,7 +10,7 @@ export default function CorporateSolutions() {
       <section id="solutions" className="section-dark merge-wave-top relative !pb-0 section-pad">
         <div className="relative z-[1] mx-auto max-w-7xl px-5 pb-8 sm:px-8 sm:pb-10">
           <Reveal className="max-w-4xl">
-            <h2 className="text-2xl font-bold leading-snug sm:text-3xl lg:text-[2.25rem] xl:text-[2.4rem] xl:whitespace-nowrap">
+            <h2 className="text-balance text-2xl font-bold leading-snug sm:text-3xl lg:text-[2.25rem] xl:text-[2.4rem]">
               Turning AI into Real Business Impact, Career Growth, and Smart Innovation
             </h2>
           </Reveal>

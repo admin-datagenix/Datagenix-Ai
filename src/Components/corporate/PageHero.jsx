@@ -22,7 +22,7 @@ export default function PageHero({
       <div className="glow-orb right-0 top-0 h-72 w-72 bg-[#a855f7]/35" aria-hidden="true" />
       <div className="glow-orb -left-24 bottom-0 h-64 w-64 bg-[#22d3ee]/15" aria-hidden="true" />
       <div
-        className={`relative mx-auto grid max-w-7xl items-center gap-10 px-5 pt-32 pb-12 sm:px-8 sm:pt-36 sm:pb-14 ${
+        className={`relative mx-auto grid max-w-7xl items-center gap-8 px-4 pt-28 pb-10 sm:gap-10 sm:px-6 sm:pt-36 sm:pb-14 lg:px-8 ${
           hasImage ? "lg:grid-cols-2 lg:gap-12" : ""
         }`}
       >
@@ -40,8 +40,8 @@ export default function PageHero({
           <h1
             className={`mt-4 font-bold text-white ${
               singleLineTitle
-                ? "text-2xl sm:text-3xl lg:text-[2.2rem] xl:text-[2.5rem] xl:whitespace-nowrap"
-                : "text-4xl sm:text-[2.75rem] lg:text-5xl xl:text-[3.25rem] leading-tight"
+                ? "text-balance text-xl sm:text-2xl md:text-3xl lg:text-[2.2rem] xl:text-[2.5rem]"
+                : "text-balance text-3xl sm:text-4xl lg:text-5xl xl:text-[3.25rem] leading-tight"
             }`}
           >
             {title}

@@ -31,9 +31,15 @@
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
-  font-size: 106.25%;
+  font-size: 100%;
   overflow-x: clip;
   max-width: 100%;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 106.25%;
+  }
 }
 
 body {
@@ -44,6 +50,14 @@ body {
   line-height: 1.65;
   text-rendering: optimizeLegibility;
   overflow-x: clip;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+img,
+video,
+canvas,
+svg {
   max-width: 100%;
 }
 
@@ -213,7 +227,8 @@ footer.section-dark.merge-wave-top {
   box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.15);
 }
 
-.btn-primary {
+.btn-primary,
+.btn-primary-nav {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -223,12 +238,20 @@ footer.section-dark.merge-wave-top {
   background-size: 200% 200%;
   color: #fff;
   font-weight: 600;
-  font-size: 1rem;
   box-shadow: 0 8px 28px -6px rgba(147, 51, 234, 0.55);
   transition: transform 0.2s ease, box-shadow 0.2s ease, background-position 0.35s ease;
 }
 
-.btn-primary:hover {
+.btn-primary {
+  font-size: 1rem;
+}
+
+.btn-primary-nav {
+  box-shadow: 0 4px 16px -4px rgba(147, 51, 234, 0.5);
+}
+
+.btn-primary:hover,
+.btn-primary-nav:hover {
   transform: translateY(-1px);
   background-position: 100% 50%;
   box-shadow: 0 14px 32px -6px rgba(192, 38, 211, 0.5);
@@ -293,7 +316,8 @@ footer.section-dark.merge-wave-top {
   .animate-float {
     animation: none;
   }
-  .btn-primary:hover {
+  .btn-primary:hover,
+  .btn-primary-nav:hover {
     transform: none;
   }
 }
