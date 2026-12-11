@@ -47,7 +47,7 @@ export default function CorporateTestimonials() {
           <div className="mt-10 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
             {visible.map((t) => (
               <article key={t.name} className="card-dark flex h-full flex-col p-5">
-                <span className="text-[10px] font-bold uppercase tracking-wide text-[#22d3ee]">{t.sector}</span>
+                <span className="text-[10px] font-bold uppercase tracking-wide text-[#28e7c5]">{t.sector}</span>
                 <blockquote className="mt-3 flex-1 text-sm leading-relaxed text-[#d8deef]">
                   &ldquo;{t.quote}&rdquo;
                 </blockquote>
@@ -72,7 +72,7 @@ export default function CorporateTestimonials() {
               onClick={prev}
               disabled={page === 0}
               aria-label="Previous testimonials"
-              className="flex h-11 w-11 items-center justify-center rounded-lg border border-white/15 text-[#22d3ee] disabled:opacity-30 hover:bg-white/5"
+              className="flex h-11 w-11 items-center justify-center rounded-lg border border-white/15 text-[#28e7c5] disabled:opacity-30 hover:bg-white/5"
             >
               <Icon name="arrowLeft" className="h-5 w-5" />
             </button>
@@ -83,7 +83,7 @@ export default function CorporateTestimonials() {
                   type="button"
                   onClick={() => setPage(i)}
                   aria-label={`Testimonials page ${i + 1}`}
-                  className={`h-2 rounded-full transition-all ${page === i ? "w-8 bg-[#22d3ee]" : "w-2 bg-white/30"}`}
+                  className={`h-2 rounded-full transition-all ${page === i ? "w-8 bg-[#28e7c5]" : "w-2 bg-white/30"}`}
                 />
               ))}
             </div>
@@ -92,7 +92,7 @@ export default function CorporateTestimonials() {
               onClick={next}
               disabled={page >= totalPages - 1}
               aria-label="Next testimonials"
-              className="flex h-11 w-11 items-center justify-center rounded-lg border border-white/15 text-[#22d3ee] disabled:opacity-30 hover:bg-white/5"
+              className="flex h-11 w-11 items-center justify-center rounded-lg border border-white/15 text-[#28e7c5] disabled:opacity-30 hover:bg-white/5"
             >
               <Icon name="arrowRight" className="h-5 w-5" />
             </button>

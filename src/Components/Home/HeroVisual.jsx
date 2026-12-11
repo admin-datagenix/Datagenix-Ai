@@ -96,7 +96,7 @@ export default function HeroVisual() {
       <Panel className="bottom-[4%] right-0 w-[52%] animate-float-delayed">
         <div className="flex items-center justify-between">
           <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#8FA1C0]">Data stream</p>
-          <span className="flex items-center gap-1.5 text-[10px] text-[#5EEAD4]">
+          <span className="flex items-center gap-1.5 text-[10px] text-[#28e7c5]">
             <span className="h-1.5 w-1.5 rounded-full bg-[#13B8A6] animate-soft-pulse" />
             Live
           </span>
@@ -123,7 +123,7 @@ export default function HeroVisual() {
       </Panel>
 
       <Panel className="right-[2%] top-[2%] flex items-center gap-3 !py-3 animate-float-delayed">
-        <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#13B8A6]/15 text-[#5EEAD4]">
+        <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#13B8A6]/15 text-[#28e7c5]">
           <Icon name="cloud" className="h-4 w-4" />
         </span>
         <div>

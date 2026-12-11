@@ -22,12 +22,14 @@ export default function CorporateImpact() {
                     </span>
                     <h3 className="min-w-0 flex-1 text-lg font-bold leading-tight">{block.title}</h3>
                   </div>
-                  <p className="mt-2 text-sm font-medium text-[#22d3ee]">{block.subtitle}</p>
+                  <p className="mt-2 text-sm font-medium text-[#28e7c5]">{block.subtitle}</p>
                   <ul className="mt-4 flex flex-col gap-2.5">
                     {block.items.map((line, idx) => (
-                      <li key={line} className="flex gap-2 text-sm text-[#b8c0d9]">
-                        <span className="font-mono text-xs text-[#7c3aed]">{String(idx + 1).padStart(2, "0")}</span>
-                        {line}
+                      <li key={line} className="flex items-start gap-2.5 text-sm leading-snug text-[#b8c0d9]">
+                        <span className="w-6 shrink-0 whitespace-nowrap font-mono text-xs tabular-nums text-[#7c3aed]">
+                          {String(idx + 1).padStart(2, "0")}
+                        </span>
+                        <span className="min-w-0 flex-1 [overflow-wrap:normal] [word-break:normal]">{line}</span>
                       </li>
                     ))}
                   </ul>

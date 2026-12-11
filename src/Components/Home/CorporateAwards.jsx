@@ -75,36 +75,21 @@ export default function CorporateAwards() {
 
         <Reveal className="mt-8 sm:mt-10">
           <article className="card grid min-w-0 grid-cols-1 overflow-hidden lg:grid-cols-2 lg:items-stretch">
-            <div
-              className={`relative flex min-w-0 flex-col ${framed ? "bg-[#f5f3ff]" : "bg-[#1e1b4b]"}`}
-            >
+            <div className="relative flex min-w-0 flex-col bg-transparent p-3 sm:p-4">
               <button
                 type="button"
                 onClick={() => setLightbox({ src: activeSrc, alt: award.title, fit })}
-                className="group relative w-full min-w-0 cursor-zoom-in text-left"
+                className="group relative block w-full min-w-0 cursor-zoom-in overflow-hidden rounded-2xl text-left"
                 aria-label={`View larger image: ${award.title}`}
               >
-                <div className="relative aspect-[4/3] w-full sm:aspect-[5/4] lg:aspect-auto lg:min-h-[min(56vw,32rem)] lg:max-h-[36rem] xl:min-h-[34rem]">
-                  <div
-                    className={`absolute inset-3 sm:inset-5 lg:inset-8 ${
-                      framed
-                        ? "rounded-lg border-2 border-[#c4b5fd] bg-white p-2 shadow-[0_10px_28px_-14px_rgba(147,51,234,0.35)] sm:rounded-xl sm:p-4"
-                        : "overflow-hidden rounded-lg sm:rounded-xl"
-                    }`}
-                  >
-                      <Image
-                        src={activeSrc}
-                        alt={award.title}
-                        fill
-                        className={
-                          framed
-                            ? "object-contain object-center transition duration-300 group-hover:scale-[1.02]"
-                            : "object-cover object-center transition duration-300 group-hover:scale-[1.02]"
-                        }
-                        sizes="(max-width: 1024px) 100vw, 50vw"
-                      />
-                  </div>
-                </div>
+                <Image
+                  src={activeSrc}
+                  alt={award.title}
+                  width={1400}
+                  height={900}
+                  className="block h-auto w-full rounded-2xl"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                />
                 <span className="absolute bottom-2 right-2 flex items-center gap-1 rounded-full bg-[#1a0b2e]/75 px-2 py-1 text-[0.65rem] font-semibold text-white opacity-90 backdrop-blur-sm sm:bottom-3 sm:right-3 sm:gap-1.5 sm:px-3 sm:py-1.5 sm:text-xs">
                   <Icon name="search" className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
                   <span className="hidden sm:inline">Tap to zoom</span>
@@ -154,13 +139,19 @@ export default function CorporateAwards() {
             <div className="flex min-w-0 flex-col bg-[#faf8ff] p-3 sm:p-5 lg:p-6">
               <div className="card flex min-w-0 flex-1 flex-col p-4 sm:p-6 lg:p-8">
                 <Meta award={award} />
-                <h3 className="mt-2 break-words text-lg font-bold leading-snug text-[#1e1b4b] sm:mt-3 sm:text-xl md:text-2xl">
+                <h3 className="mt-2 break-words text-2xl font-bold leading-snug text-[#1e1b4b] sm:mt-3 sm:text-3xl md:text-[2rem]">
                   {award.title}
                 </h3>
                 <p className="mt-2 flex-1 break-words text-sm leading-relaxed text-[#5b5675] sm:mt-3 sm:text-base">
                   {award.body}
                 </p>
-                <p className="mt-3 break-words text-xs font-medium text-[#334155] sm:mt-4 sm:text-sm">{award.source}</p>
+                <p
+                  className={`mt-3 break-words text-xs font-medium text-[#334155] sm:mt-4 sm:text-sm ${
+                    framed ? "inline-flex w-fit rounded-md border border-[#28e7c5] px-2.5 py-1" : ""
+                  }`}
+                >
+                  {award.source}
+                </p>
 
                 <div className="mt-5 flex min-w-0 items-center justify-between gap-2 border-t border-[#e9e0f5] pt-5 sm:mt-6 sm:gap-4 sm:pt-6">
                   <button

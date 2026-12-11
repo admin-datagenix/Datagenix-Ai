@@ -91,7 +91,7 @@ export default function ProductsPage() {
       <div className="section-light merge-wave-top !pt-[calc(var(--wave-h)+0.35rem)]">
       <nav
         aria-label="Jump to product"
-        className="sticky top-[68px] z-40 border-b border-[#e9e0f5]/80 bg-[#f5f3ff]/95 shadow-[0_2px_12px_-8px_rgba(76,29,149,0.2)] backdrop-blur-md"
+        className="relative z-10"
       >
         <ProductScrollNav products={PRODUCTS} />
       </nav>
@@ -107,7 +107,7 @@ export default function ProductsPage() {
             >
               <div className="mx-auto max-w-7xl">
                 <Reveal>
-                  <header className="flex flex-wrap items-center justify-between gap-4 rounded-xl bg-gradient-to-r from-[#2e1065] via-[#4c1d95] to-[#6b21a8] px-5 py-4 text-white sm:px-6">
+                  <header className="flex flex-wrap items-center justify-between gap-4 rounded-xl bg-gradient-to-r from-[#14353c] via-[#241452] to-[#6b21a8] px-5 py-4 text-white sm:px-6">
                     <div className="flex flex-wrap items-center gap-3">
                       <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-white/15 text-sm font-bold">
                         {String(i + 1).padStart(2, "0")}
@@ -121,7 +121,7 @@ export default function ProductsPage() {
                     </div>
                     <div className="flex flex-wrap gap-2">
                       <span className="rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">{product.industry}</span>
-                      <span className="rounded-full bg-[#22d3ee]/20 px-3 py-1 text-xs font-semibold text-[#a5f3fc]">
+                      <span className="rounded-full bg-[#28e7c5]/20 px-3 py-1 text-xs font-semibold text-[#28e7c5]">
                         {product.tag}
                       </span>
                     </div>

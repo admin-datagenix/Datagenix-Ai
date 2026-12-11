@@ -32,7 +32,7 @@ export default function BlogExplorer({ posts }) {
         >
           <div className="relative flex min-h-[220px] flex-col justify-between overflow-hidden bg-[#1e1b4b] p-8 text-white sm:p-10">
             <div className="absolute -bottom-24 -right-16 h-64 w-64 rounded-full bg-[#9333EA]/30 blur-[90px]" aria-hidden="true" />
-            <span className="relative inline-flex w-fit items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-[#5EEAD4]">
+            <span className="relative inline-flex w-fit items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-[#28e7c5]">
               Featured insight
             </span>
             <Icon name="newspaper" className="relative h-12 w-12 text-[#60A5FA]" strokeWidth={1.2} />

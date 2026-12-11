@@ -561,8 +561,8 @@ export const HOME_HERO = {
     "DatagenixAI is a technology-driven company focused on transforming businesses through practical AI solutions. With deep expertise in AI, Data Science, IoT, and Embedded Systems, we bridge the gap between advanced technology and real-world applications—especially for MSMEs and growing enterprises.",
   ctaPrimary: { label: "Explore Products", href: "/Products" },
   ctaSecondary: { label: "Contact Us", href: "/#contact" },
-  heroImage: "/Images/HeroSec/home-hero-ai-copilot.jpg",
-  heroImageAlt: "Professional collaborating with an AI humanoid assistant",
+  heroImage: "/Images/HeroSec/home-hero-network.jpg",
+  heroImageAlt: "Neural network model on a glowing data grid",
 };
 
 export const HOME_ABOUT_CARDS = [

@@ -26,7 +26,7 @@ export default function CorporateSolutions() {
                     <h3 className="min-w-0 flex-1 text-lg font-bold leading-tight sm:text-xl">{item.title}</h3>
                   </div>
                   <p className="mt-3 flex-1 text-sm leading-relaxed text-[#b8c0d9]">{item.body}</p>
-                  <Link href={item.href} className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#22d3ee]">
+                  <Link href={item.href} className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#28e7c5]">
                     Learn more <Icon name="arrowRight" className="h-4 w-4" />
                   </Link>
                 </article>

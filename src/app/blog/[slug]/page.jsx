@@ -87,7 +87,7 @@ export default async function BlogPostPage({ params }) {
             </Link>
           </nav>
           <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-[#9AAACB]">
-            <span className="font-semibold text-[#5EEAD4]">{blog.category}</span>
+            <span className="font-semibold text-[#28e7c5]">{blog.category}</span>
             <span className="h-1 w-1 rounded-full bg-white/30" />
             <time>{blog.date}</time>
             <span className="h-1 w-1 rounded-full bg-white/30" />

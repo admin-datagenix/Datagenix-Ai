@@ -53,18 +53,18 @@ export default function Footer() {
             <ul className="mt-5 flex flex-col gap-2.5 text-sm">
               <li>
                 <a href={`mailto:${COMPANY.email}`} className="inline-flex items-center gap-3 text-[#DCE6F5] hover:text-white">
-                  <Icon name="mail" className="h-4 w-4 text-[#5EEAD4]" />
+                  <Icon name="mail" className="h-4 w-4 text-[#28e7c5]" />
                   {COMPANY.email}
                 </a>
               </li>
               <li>
                 <a href={COMPANY.phoneHref} className="inline-flex items-center gap-3 text-[#DCE6F5] hover:text-white">
-                  <Icon name="phone" className="h-4 w-4 text-[#5EEAD4]" />
+                  <Icon name="phone" className="h-4 w-4 text-[#28e7c5]" />
                   {COMPANY.phone}
                 </a>
               </li>
               <li className="inline-flex items-center gap-3 text-[#9AAACB]">
-                <Icon name="mapPin" className="h-4 w-4 text-[#5EEAD4]" />
+                <Icon name="mapPin" className="h-4 w-4 text-[#28e7c5]" />
                 {COMPANY.location}
               </li>
             </ul>

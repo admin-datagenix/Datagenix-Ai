@@ -265,12 +265,12 @@ export default function AboutPage() {
       <section className="section-light section-pad">
         <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <Reveal>
-            <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-2xl border border-[#DCE6F5] bg-white">
+            <div className="relative mx-auto aspect-[4/5] w-full max-w-[220px] overflow-hidden rounded-2xl border border-[#DCE6F5] bg-white sm:max-w-[260px]">
               <Image
                 src="/Images/Founder.jpeg"
                 alt="Mr. Vinay Khilare, Founder & Director of Datagenix"
                 fill
-                sizes="(max-width: 1024px) 90vw, 420px"
+                sizes="260px"
                 className="object-cover object-top"
               />
             </div>

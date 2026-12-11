@@ -1,37 +1,9 @@
-/** Curve-only waves — transparent above; section below uses .merge-wave-top */
-const LIGHT = "#f5f3ff";
-const DARK = "#1a0b2e";
-
-export function WaveToLight({ to = LIGHT, className = "" }) {
-  return (
-    <div
-      className={`wave-cap pointer-events-none relative z-0 block w-full ${className}`}
-      aria-hidden="true"
-    >
-      <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
-        <path
-          fill={to}
-          d="M0,22 C240,46 480,2 720,22 C960,42 1200,6 1440,26 L1440,48 L0,48 Z"
-        />
-      </svg>
-    </div>
-  );
+export function WaveToLight() {
+  return null;
 }
 
-export function WaveToDark({ className = "" }) {
-  return (
-    <div
-      className={`wave-cap pointer-events-none relative z-0 block w-full ${className}`}
-      aria-hidden="true"
-    >
-      <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
-        <path
-          fill={DARK}
-          d="M0,26 C360,4 720,38 1080,20 C1260,10 1380,16 1440,22 L1440,48 L0,48 Z"
-        />
-      </svg>
-    </div>
-  );
+export function WaveToDark() {
+  return null;
 }
 
 export function WaveEyebrow() {

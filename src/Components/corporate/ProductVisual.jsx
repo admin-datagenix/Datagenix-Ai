@@ -8,7 +8,7 @@ function Frame({ children, label, icon }) {
         aria-hidden="true"
       />
       <div className="absolute left-5 top-5 flex items-center gap-2 rounded-md border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[11px] font-medium uppercase tracking-[0.14em] text-[#B6C3DA]">
-        <Icon name={icon} className="h-3.5 w-3.5 text-[#5EEAD4]" />
+        <Icon name={icon} className="h-3.5 w-3.5 text-[#28e7c5]" />
         {label}
       </div>
       <div className="relative flex h-full w-full items-center justify-center p-10">{children}</div>
@@ -39,8 +39,8 @@ function VendingVisual() {
         <rect x="166" y="30" width="18" height="3" rx="1.5" fill="#fff" fillOpacity="0.8" />
         <rect x="166" y="37" width="12" height="3" rx="1.5" fill="#fff" fillOpacity="0.5" />
         <rect x="166" y="48" width="18" height="10" rx="2" fill="#fff" fillOpacity="0.9" />
-        <rect x="162" y="72" width="26" height="26" rx="3" fill="#132447" stroke="#5EEAD4" strokeOpacity="0.5" />
-        <path d="M168 85h14M175 78v14" stroke="#5EEAD4" strokeWidth="1.5" strokeLinecap="round" />
+        <rect x="162" y="72" width="26" height="26" rx="3" fill="#132447" stroke="#28e7c5" strokeOpacity="0.5" />
+        <path d="M168 85h14M175 78v14" stroke="#28e7c5" strokeWidth="1.5" strokeLinecap="round" />
         <rect x="74" y="158" width="114" height="34" rx="4" fill="#132447" />
         <circle cx="200" cy="18" r="4" fill="#13B8A6" className="animate-soft-pulse" />
       </svg>
@@ -70,7 +70,7 @@ function WashVisual() {
             <path d={`M${x - 20} 44v18`} stroke="#9333EA" strokeWidth="2" />
             <path
               d={`M${x - 26} 66l6 22M${x - 20} 66v24M${x - 14} 66l-6 22`}
-              stroke="#5EEAD4"
+              stroke="#28e7c5"
               strokeOpacity="0.6"
               strokeWidth="1.2"
               className="animate-dash"

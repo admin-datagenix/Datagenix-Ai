@@ -20,7 +20,7 @@ export default function PageHero({
   return (
     <section className="section-dark relative overflow-hidden !pb-0">
       <div className="glow-orb right-0 top-0 h-72 w-72 bg-[#a855f7]/35" aria-hidden="true" />
-      <div className="glow-orb -left-24 bottom-0 h-64 w-64 bg-[#22d3ee]/15" aria-hidden="true" />
+      <div className="glow-orb -left-24 bottom-0 h-64 w-64 bg-[#28e7c5]/15" aria-hidden="true" />
       <div
         className={`relative mx-auto grid max-w-7xl items-center gap-8 px-4 pt-28 pb-10 sm:gap-10 sm:px-6 sm:pt-36 sm:pb-14 lg:px-8 ${
           hasImage ? "lg:grid-cols-2 lg:gap-12" : ""
@@ -52,7 +52,7 @@ export default function PageHero({
 
         {hasImage ? (
           <div className="relative mx-auto w-full max-w-xl lg:max-w-none">
-            <div className="rounded-2xl bg-gradient-to-br from-[#a855f7]/50 via-[#c026d3]/30 to-[#22d3ee]/40 p-[3px] shadow-[0_24px_48px_-16px_rgba(124,58,237,0.55)]">
+            <div className="rounded-2xl bg-gradient-to-br from-[#28e7c5]/55 via-[#6d6ef2]/40 to-[#c026d3]/45 p-[3px] shadow-[0_24px_48px_-16px_rgba(124,58,237,0.55)]">
               <div className="card-dark overflow-hidden rounded-[calc(1rem-3px)] p-2">
                 <div
                   className={

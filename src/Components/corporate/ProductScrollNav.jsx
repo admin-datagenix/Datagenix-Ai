@@ -39,8 +39,8 @@ export default function ProductScrollNav({ products }) {
             aria-current={selected ? "true" : undefined}
             className={`rounded-lg px-2.5 py-1.5 text-sm font-semibold transition-all sm:px-3 sm:py-2 ${
               selected
-                ? "bg-white text-[#1e1b4b] shadow-[0_4px_14px_-4px_rgba(76,29,149,0.35)] ring-1 ring-[#e9e0f5]"
-                : "bg-gradient-to-r from-[#9333ea]/25 via-[#a855f7]/20 to-[#c026d3]/20 text-[#5b21b6] hover:from-[#9333ea]/35 hover:via-[#a855f7]/28 hover:to-[#c026d3]/28"
+                ? "bg-gradient-to-r from-[#28e7c5]/45 via-[#6d6ef2]/35 to-[#c026d3]/40 text-[#1e1b4b]"
+                : "bg-gradient-to-r from-[#28e7c5]/28 via-[#5b6ee8]/22 to-[#c026d3]/22 text-[#5b21b6] hover:from-[#28e7c5]/38 hover:via-[#6d5ef7]/30 hover:to-[#c026d3]/30"
             }`}
           >
             <span className={selected ? "text-[#9333ea]" : "text-[#7e22ce]"}>
